@@ -1,0 +1,1381 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --purple: #5b2bc7;
+  --purple-light: #eee7ff;
+  --text: #172142;
+  --muted: #66708b;
+  --white: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+
+  color: var(--text);
+
+  background:
+    radial-gradient(
+      circle at 8% 55%,
+      #eee7ff 0 7%,
+      transparent 7.2%
+    ),
+
+    radial-gradient(
+      circle at 94% 42%,
+      #f2eaff 0 8%,
+      transparent 8.2%
+    ),
+
+    linear-gradient(
+      135deg,
+      #ffffff 0%,
+      #faf8ff 55%,
+      #f4efff 100%
+    );
+
+  min-height: 100vh;
+
+  overflow-x: hidden;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+
+  width: min(1280px, 90%);
+
+  height: 95px;
+
+  margin: auto;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 30px;
+}
+
+
+.logo {
+
+  text-decoration: none;
+
+  color: #392080;
+
+  font-family: "Pacifico", cursive;
+
+  font-size: 25px;
+
+  white-space: nowrap;
+}
+
+
+nav {
+
+  display: flex;
+
+  gap: 42px;
+}
+
+
+nav a {
+
+  color: var(--text);
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  position: relative;
+
+  padding: 15px 0;
+}
+
+
+nav a.active {
+
+  color: var(--purple);
+}
+
+
+nav a.active::after {
+
+  content: "";
+
+  position: absolute;
+
+  bottom: 3px;
+
+  left: 0;
+
+  right: 0;
+
+  height: 3px;
+
+  border-radius: 10px;
+
+  background: var(--purple);
+}
+
+
+.top-btn {
+
+  padding: 15px 25px;
+
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6331d2,
+      #5120b5
+    );
+
+  color: white;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  box-shadow:
+    0 12px 25px
+    rgba(91, 43, 199, .22);
+
+  transition: .25s;
+}
+
+
+.top-btn:hover {
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 16px 30px
+    rgba(91, 43, 199, .3);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+
+  width: min(1280px, 90%);
+
+  min-height: 650px;
+
+  margin: 20px auto 0;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  align-items: center;
+
+  gap: 20px;
+}
+
+
+.hero-content {
+
+  padding: 30px 0 60px;
+}
+
+
+.badge {
+
+  display: inline-block;
+
+  color: var(--purple);
+
+  background: #eee6ff;
+
+  border-radius: 30px;
+
+  padding: 11px 18px;
+
+  margin-bottom: 28px;
+
+  font-weight: 700;
+
+  font-size: 13px;
+}
+
+
+.hero h1 {
+
+  font-size: clamp(
+    48px,
+    5vw,
+    72px
+  );
+
+  line-height: .98;
+
+  letter-spacing: -3px;
+
+  margin-bottom: 2px;
+}
+
+
+.hero h2 {
+
+  font-family: "Pacifico", cursive;
+
+  color: var(--purple);
+
+  font-size: clamp(
+    50px,
+    5vw,
+    75px
+  );
+
+  font-weight: 400;
+
+  line-height: 1.15;
+
+  margin-bottom: 22px;
+}
+
+
+.intro {
+
+  color: var(--muted);
+
+  max-width: 590px;
+
+  line-height: 1.75;
+
+  font-size: 16px;
+
+  margin-bottom: 30px;
+}
+
+
+/* =========================
+   COUNTDOWN
+========================= */
+
+.countdown {
+
+  display: flex;
+
+  gap: 14px;
+
+  margin-bottom: 28px;
+}
+
+
+.countdown div {
+
+  width: 102px;
+
+  height: 92px;
+
+  border-radius: 14px;
+
+  background:
+    rgba(255,255,255,.9);
+
+  box-shadow:
+    0 10px 28px
+    rgba(65,45,130,.08);
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+
+.countdown strong {
+
+  color: var(--purple);
+
+  font-size: 28px;
+}
+
+
+.countdown span {
+
+  color: var(--muted);
+
+  font-size: 10px;
+
+  margin-top: 4px;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.main-btn {
+
+  display: inline-block;
+
+  padding: 16px 25px;
+
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6331d2,
+      #5120b5
+    );
+
+  color: white;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  box-shadow:
+    0 12px 25px
+    rgba(91,43,199,.22);
+
+  transition: .25s;
+}
+
+
+.main-btn:hover {
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 16px 30px
+    rgba(91,43,199,.3);
+}
+
+
+.rsvp-row {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 25px;
+}
+
+
+.rsvp-row span {
+
+  color: var(--muted);
+
+  font-size: 14px;
+}
+
+
+/* =========================
+   HERO VISUAL
+========================= */
+
+.hero-visual {
+
+  height: 590px;
+
+  position: relative;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+
+.glow {
+
+  position: absolute;
+
+  width: 520px;
+
+  height: 520px;
+
+  border-radius: 50%;
+
+  background: #e8ddff;
+}
+
+
+/* =========================
+   BALLOONS
+========================= */
+
+.balloon {
+
+  position: absolute;
+
+  border-radius:
+    50% 50% 47% 47%;
+
+  z-index: 1;
+
+  box-shadow:
+    inset -15px -18px 30px
+    rgba(0,0,0,.08);
+}
+
+
+.balloon::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 1px;
+
+  height: 120px;
+
+  background: #aaa;
+
+  left: 50%;
+
+  top: 97%;
+}
+
+
+.purple {
+
+  width: 170px;
+
+  height: 210px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #a77aff,
+      #6735cc
+    );
+
+  top: 45px;
+
+  right: 40px;
+
+  transform: rotate(9deg);
+}
+
+
+.cream {
+
+  width: 155px;
+
+  height: 190px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #fff7e9,
+      #dfd2bf
+    );
+
+  top: 170px;
+
+  right: -5px;
+
+  transform: rotate(-12deg);
+}
+
+
+.small {
+
+  width: 100px;
+
+  height: 125px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #c8b2ff,
+      #8c66e4
+    );
+
+  bottom: 100px;
+
+  right: 40px;
+}
+
+
+/* =========================
+   CAKE
+========================= */
+
+.cake-card {
+
+  position: relative;
+
+  z-index: 3;
+
+  width: 370px;
+
+  height: 420px;
+
+  background:
+    linear-gradient(
+      160deg,
+      #f4eff9,
+      #fff
+    );
+
+  border-radius: 28px;
+
+  box-shadow:
+    0 30px 60px
+    rgba(66,42,122,.18);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: flex-end;
+
+  padding-bottom: 65px;
+}
+
+
+.cake-plate {
+
+  position: absolute;
+
+  width: 310px;
+
+  height: 32px;
+
+  background: #d9d6df;
+
+  border-radius: 50%;
+
+  bottom: 55px;
+}
+
+
+.cake-body {
+
+  position: absolute;
+
+  width: 255px;
+
+  height: 170px;
+
+  bottom: 75px;
+
+  border-radius:
+    22px 22px 35px 35px;
+
+  background:
+    linear-gradient(
+      #fff9f4 0 72%,
+      #d9b9ff 72% 100%
+    );
+
+  box-shadow:
+    inset 0 -8px 0
+    rgba(107,43,196,.12);
+}
+
+
+.cake-top {
+
+  position: absolute;
+
+  width: 255px;
+
+  height: 58px;
+
+  bottom: 215px;
+
+  background: #fffdf9;
+
+  border-radius: 50%;
+
+  box-shadow:
+    inset 0 -8px 0 #e5d9e9;
+}
+
+
+/* =========================
+   CANDLES
+========================= */
+
+.candles {
+
+  position: absolute;
+
+  bottom: 258px;
+
+  z-index: 4;
+
+  display: flex;
+
+  gap: 13px;
+}
+
+
+.candles i {
+
+  width: 9px;
+
+  height: 65px;
+
+  background:
+    repeating-linear-gradient(
+      135deg,
+      #b68aff 0 6px,
+      #fff 6px 12px
+    );
+
+  border-radius: 5px;
+
+  position: relative;
+}
+
+
+.candles i::before {
+
+  content: "";
+
+  position: absolute;
+
+  width: 11px;
+
+  height: 17px;
+
+  border-radius:
+    50% 50% 50% 0;
+
+  background: #ffbd5b;
+
+  transform: rotate(-45deg);
+
+  top: -18px;
+
+  left: -1px;
+
+  box-shadow:
+    0 0 15px #ffc85c;
+}
+
+
+/* =========================
+   NOTE
+========================= */
+
+.note {
+
+  position: absolute;
+
+  z-index: 5;
+
+  right: -50px;
+
+  bottom: 15px;
+
+  width: 220px;
+
+  padding: 24px 20px;
+
+  background:
+    rgba(255,255,255,.94);
+
+  border-radius: 15px;
+
+  transform: rotate(7deg);
+
+  box-shadow:
+    0 20px 35px
+    rgba(65,45,130,.13);
+
+  text-align: center;
+}
+
+
+.note span,
+.note b {
+
+  color: var(--purple);
+
+  font-size: 23px;
+}
+
+
+.note p {
+
+  font-family: "Pacifico", cursive;
+
+  font-size: 22px;
+
+  color: #303654;
+
+  line-height: 1.4;
+
+  margin: 10px 0;
+}
+
+
+/* =========================
+   DETAILS
+========================= */
+
+.details {
+
+  width: min(1280px, 90%);
+
+  margin: -10px auto 80px;
+
+  background:
+    rgba(255,255,255,.88);
+
+  border-radius: 22px;
+
+  padding: 28px 35px;
+
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr 1.4fr;
+
+  gap: 30px;
+
+  box-shadow:
+    0 15px 45px
+    rgba(65,45,130,.08);
+}
+
+
+.detail {
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 17px;
+}
+
+
+.icon {
+
+  width: 50px;
+
+  height: 50px;
+
+  border-radius: 50%;
+
+  background: #eee8ff;
+
+  color: var(--purple);
+
+  display: grid;
+
+  place-items: center;
+
+  font-size: 24px;
+
+  flex-shrink: 0;
+}
+
+
+.detail small {
+
+  color: var(--purple);
+
+  font-weight: 700;
+}
+
+
+.detail p {
+
+  margin-top: 9px;
+
+  line-height: 1.45;
+}
+
+
+.detail p span {
+
+  color: var(--muted);
+
+  font-size: 14px;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about,
+.rsvp {
+
+  width: min(1000px, 90%);
+
+  margin: 0 auto 80px;
+
+  text-align: center;
+}
+
+
+.section-label {
+
+  color: var(--purple);
+
+  font-weight: 700;
+
+  font-size: 13px;
+}
+
+
+.about h3,
+.rsvp h3 {
+
+  font-size: 38px;
+
+  margin: 12px 0;
+}
+
+
+.about p {
+
+  color: var(--muted);
+}
+
+
+/* =========================
+   RSVP
+========================= */
+
+.rsvp {
+
+  background: white;
+
+  border-radius: 25px;
+
+  padding: 45px;
+
+  box-shadow:
+    0 15px 45px
+    rgba(65,45,130,.08);
+}
+
+
+.rsvp form {
+
+  display: flex;
+
+  max-width: 600px;
+
+  margin: 25px auto 0;
+
+  gap: 10px;
+}
+
+
+.rsvp input {
+
+  flex: 1;
+
+  border: 1px solid #ddd5ef;
+
+  border-radius: 10px;
+
+  padding: 15px;
+
+  outline: none;
+
+  font: inherit;
+}
+
+
+.rsvp button {
+
+  padding: 0 22px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6331d2,
+      #5120b5
+    );
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+  text-align: center;
+
+  color: #8a819d;
+
+  padding: 25px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 1000px) {
+
+  .navbar {
+    width: 92%;
+  }
+
+  nav {
+    gap: 20px;
+  }
+
+  .hero {
+    width: 92%;
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding-top: 30px;
+  }
+
+  .hero-content {
+    padding: 20px 0 0;
+  }
+
+  .intro {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .countdown {
+    justify-content: center;
+  }
+
+  .rsvp-row {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    width: 100%;
+    height: 560px;
+    margin-top: 10px;
+  }
+
+  .details {
+    width: 92%;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .detail:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 700px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+
+  /* NAVBAR */
+
+  .navbar {
+    width: 92%;
+    height: 75px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .top-btn {
+    padding: 11px 16px;
+    font-size: 12px;
+  }
+
+
+  /* HERO */
+
+  .hero {
+    width: 92%;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 10px;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding: 25px 0 0;
+  }
+
+
+  /* BADGE */
+
+  .badge {
+    font-size: 11px;
+    padding: 9px 14px;
+    margin-bottom: 20px;
+  }
+
+
+  /* TITLE */
+
+  .hero h1 {
+    font-size: clamp(38px, 11vw, 52px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+  }
+
+  .hero h2 {
+    font-size: clamp(42px, 12vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+  }
+
+
+  /* TEXT */
+
+  .intro {
+    width: 100%;
+    font-size: 14px;
+    line-height: 1.65;
+    margin-bottom: 25px;
+  }
+
+
+  /* COUNTDOWN */
+
+  .countdown {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 7px;
+    margin-bottom: 25px;
+  }
+
+  .countdown div {
+    width: 100%;
+    height: 72px;
+    border-radius: 12px;
+  }
+
+  .countdown strong {
+    font-size: 21px;
+  }
+
+  .countdown span {
+    font-size: 8px;
+  }
+
+
+  /* RSVP BUTTON */
+
+  .rsvp-row {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .main-btn {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+  }
+
+  .rsvp-row span {
+    font-size: 12px;
+  }
+
+
+  /* =================================
+     HERO IMAGE / CAKE
+  ================================= */
+
+  .hero-visual {
+    width: 100%;
+    height: 480px;
+    margin: 10px 0 0;
+    transform: none;
+  }
+
+  .glow {
+    width: 330px;
+    height: 330px;
+  }
+
+
+  /* CAKE */
+
+  .cake-card {
+    width: 280px;
+    height: 340px;
+    border-radius: 22px;
+    padding-bottom: 50px;
+  }
+
+  .cake-plate {
+    width: 230px;
+    height: 25px;
+    bottom: 40px;
+  }
+
+  .cake-body {
+    width: 190px;
+    height: 125px;
+    bottom: 55px;
+  }
+
+  .cake-top {
+    width: 190px;
+    height: 45px;
+    bottom: 160px;
+  }
+
+  .candles {
+    bottom: 195px;
+    gap: 9px;
+  }
+
+  .candles i {
+    width: 7px;
+    height: 50px;
+  }
+
+
+  /* BALLOONS */
+
+  .purple {
+    width: 110px;
+    height: 140px;
+    top: 35px;
+    right: 5px;
+  }
+
+  .cream {
+    width: 100px;
+    height: 125px;
+    top: 130px;
+    right: -15px;
+  }
+
+  .small {
+    width: 70px;
+    height: 90px;
+    bottom: 60px;
+    right: 10px;
+  }
+
+
+  /* NOTE */
+
+  .note {
+    width: 165px;
+    padding: 16px 12px;
+    right: 0;
+    bottom: 10px;
+  }
+
+  .note p {
+    font-size: 16px;
+  }
+
+  .note span,
+  .note b {
+    font-size: 17px;
+  }
+
+
+  /* =================================
+     DETAILS
+  ================================= */
+
+  .details {
+    width: 92%;
+    margin: 0 auto 60px;
+    padding: 22px 18px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 22px;
+
+    border-radius: 18px;
+  }
+
+  .detail {
+    width: 100%;
+  }
+
+  .detail p {
+    font-size: 14px;
+  }
+
+  .icon {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+
+
+  /* =================================
+     ABOUT
+  ================================= */
+
+  .about {
+    width: 92%;
+    margin-bottom: 60px;
+  }
+
+  .about h3,
+  .rsvp h3 {
+    font-size: 28px;
+    line-height: 1.25;
+  }
+
+  .about p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+
+  /* =================================
+     RSVP
+  ================================= */
+
+  .rsvp {
+    width: 92%;
+    padding: 30px 20px;
+    margin-bottom: 50px;
+  }
+
+  .rsvp form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .rsvp input {
+    width: 100%;
+    height: 50px;
+  }
+
+  .rsvp button {
+    width: 100%;
+    height: 50px;
+  }
+
+
+  /* FOOTER */
+
+  footer {
+    font-size: 12px;
+    padding: 20px;
+  }
+}
+
+
+/* =================================
+   SMALL PHONE
+================================= */
+
+@media (max-width: 380px) {
+
+  .navbar {
+    width: 94%;
+  }
+
+  .logo {
+    font-size: 17px;
+  }
+
+  .top-btn {
+    padding: 9px 11px;
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero h2 {
+    font-size: 40px;
+  }
+
+  .intro {
+    font-size: 13px;
+  }
+
+  .countdown {
+    gap: 4px;
+  }
+
+  .countdown div {
+    height: 65px;
+  }
+
+  .countdown strong {
+    font-size: 18px;
+  }
+
+  .countdown span {
+    font-size: 7px;
+  }
+
+  .hero-visual {
+    height: 430px;
+  }
+
+  .cake-card {
+    width: 250px;
+    height: 310px;
+  }
+
+  .note {
+    width: 145px;
+    right: -5px;
+  }
+
+  .note p {
+    font-size: 14px;
+  }
+
+}

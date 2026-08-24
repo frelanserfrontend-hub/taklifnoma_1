@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tug‘ilgan kun taklifnomasi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+    <a href="#" class="logo">
+      Birthday Party 🎉
+    </a>
+
+    <nav>
+      <a href="#home" class="active">Taklifnoma</a>
+      <a href="#about">Tadbir haqida</a>
+      <a href="#location">Manzil</a>
+      <a href="#rsvp">RSVP</a>
+    </nav>
+
+    <a href="#rsvp" class="top-btn">
+      RSVP Qilish
+    </a>
+
+  </header>
+
+
+  <!-- HERO -->
+  <main id="home">
+
+    <section class="hero">
+
+      <!-- LEFT -->
+      <div class="hero-content">
+
+        <div class="badge">
+          ♥ &nbsp; SIZ UCHUN MAXSUS
+        </div>
+
+        <h1>
+          Tug‘ilgan kunimga
+        </h1>
+
+        <h2>
+          Taklif qilaman!
+        </h2>
+
+        <p class="intro">
+          Sizni eng qadrli kunim — tug‘ilgan kunimni
+          yanada unutilmas qilish uchun taklif qilaman.
+          Sizning ishtirokingiz meni juda xursand qiladi!
+        </p>
+
+
+        <!-- COUNTDOWN -->
+        <div class="countdown">
+
+          <div>
+            <strong id="days">12</strong>
+            <span>KUN</span>
+          </div>
+
+          <div>
+            <strong id="hours">07</strong>
+            <span>SOAT</span>
+          </div>
+
+          <div>
+            <strong id="minutes">45</strong>
+            <span>DAQIQA</span>
+          </div>
+
+          <div>
+            <strong id="seconds">30</strong>
+            <span>SONIYA</span>
+          </div>
+
+        </div>
+
+
+        <!-- RSVP -->
+        <div class="rsvp-row">
+
+          <a href="#rsvp" class="main-btn">
+            ▣ &nbsp; RSVP QILING
+          </a>
+
+          <span>
+            Iltimos, 20-maygacha javob bering.
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <!-- RIGHT -->
+      <div class="hero-visual">
+
+        <div class="glow"></div>
+
+        <!-- Balloons -->
+        <div class="balloon purple"></div>
+        <div class="balloon cream"></div>
+        <div class="balloon small"></div>
+
+
+        <!-- CAKE -->
+        <div class="cake-card">
+
+          <div class="candles">
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+          </div>
+
+          <div class="cake-top"></div>
+
+          <div class="cake-body"></div>
+
+          <div class="cake-plate"></div>
+
+        </div>
+
+
+        <!-- NOTE -->
+        <div class="note">
+
+          <span>♥</span>
+
+          <p>
+            Keling,<br>
+            birga nishonlaymiz!
+          </p>
+
+          <b>♡</b>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- DETAILS -->
+    <section class="details" id="location">
+
+      <div class="detail">
+
+        <div class="icon">
+          ▣
+        </div>
+
+        <div>
+
+          <small>SANA</small>
+
+          <p>
+            25-may, 2024<br>
+            <span>(Shanba)</span>
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="detail">
+
+        <div class="icon">
+          ◷
+        </div>
+
+        <div>
+
+          <small>VAQT</small>
+
+          <p>
+            18:00<br>
+            <span>kechqurun</span>
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="detail">
+
+        <div class="icon">
+          ⌖
+        </div>
+
+        <div>
+
+          <small>MANZIL</small>
+
+          <p>
+            Toshkent shahri,<br>
+            Yakkasaroy tumani,<br>
+            «Xushnud» restorani
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+      <span class="section-label">
+        BIZ BILAN BIRGA
+      </span>
+
+      <h3>
+        Unutilmas kunni birga yaratamiz ✨
+      </h3>
+
+      <p>
+        Yaxshi kayfiyat, shirin tort va yaqin
+        insonlar davrasida sizni kutaman!
+      </p>
+
+    </section>
+
+
+    <!-- RSVP -->
+    <section class="rsvp" id="rsvp">
+
+      <div>
+
+        <span class="section-label">
+          SIZNI KUTAMAN
+        </span>
+
+        <h3>
+          Kelishingizni tasdiqlang
+        </h3>
+
+      </div>
+
+
+      <form
+        onsubmit="event.preventDefault(); alert('Rahmat! RSVP qabul qilindi 🎉');"
+      >
+
+        <input
+          type="text"
+          placeholder="Ismingiz"
+          required
+        >
+
+        <button type="submit">
+          Men boraman ♥
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+
+  <footer>
+    Birthday Party • 2024
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script>
+
+    const target =
+      new Date("2024-05-25T18:00:00").getTime();
+
+
+    function updateCountdown() {
+
+      const now = Date.now();
+
+      const diff = target - now;
+
+
+      if (diff <= 0) {
+
+        document.getElementById("days").textContent = "00";
+        document.getElementById("hours").textContent = "00";
+        document.getElementById("minutes").textContent = "00";
+        document.getElementById("seconds").textContent = "00";
+
+        return;
+
+      }
+
+
+      const days =
+        Math.floor(diff / 86400000);
+
+      const hours =
+        Math.floor((diff / 3600000) % 24);
+
+      const minutes =
+        Math.floor((diff / 60000) % 60);
+
+      const seconds =
+        Math.floor((diff / 1000) % 60);
+
+
+      document.getElementById("days").textContent =
+        String(days).padStart(2, "0");
+
+      document.getElementById("hours").textContent =
+        String(hours).padStart(2, "0");
+
+      document.getElementById("minutes").textContent =
+        String(minutes).padStart(2, "0");
+
+      document.getElementById("seconds").textContent =
+        String(seconds).padStart(2, "0");
+
+    }
+
+
+    updateCountdown();
+
+    setInterval(updateCountdown, 1000);
+
+  </script>
+
+</body>
+</html>
